@@ -1,0 +1,22 @@
+[project]
+name = "cms"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Zebediah Upton",email = "zebediah.upton@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "flask (>=3.1.2,<4.0.0)",
+    "markdown (>=3.10.1,<4.0.0)",
+    "pyyaml (>=6.0.3,<7.0.0)",
+    "bcrypt (>=5.0.0,<6.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "cms", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

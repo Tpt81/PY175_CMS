@@ -1,0 +1,15 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<form action = "{{ url_for('login') }}" method="post">
+    <label for="username">Username: <input name="username" /></label>
+    <div>
+    <label for="password">Password: <input name="password" /></label>
+    </div>
+    <div>
+        <button type="submit">Sign In</button>
+    </div>
+</form>
+
+{% endblock %}
+
